@@ -1,0 +1,5 @@
+name: "manga_identification"
+title: "Identify a manga from a social post"
+description: "Identify the manga or doujinshi shown in an X post, Instagram reel, social link, or page image, and deliver the exact title, author, and official product ID or link."
+category: "Work and knowledge"
+include_in_prompt: true
